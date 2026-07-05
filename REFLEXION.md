@@ -52,6 +52,7 @@ Dans un contexte de petite équipe très lean (startup), l'objectif est le ROI m
 - **Tests d'intégration sur les APIs principales :** Vérifier que `POST /webhooks/payment` et `POST /registrations` répondent les bons codes HTTP.
 - **Frontend : Tests E2E minimaux sur les chemins critiques (Happy paths) :** Playwright/Cypress juste pour vérifier que l'utilisateur peut cliquer sur "Acheter" et remplir le formulaire. 
 - **Zapper les tests unitaires frontend (UI) :** Les composants UI changent trop vite en startup. S'appuyer sur TypeScript pour rattraper les erreurs de props, plutôt que de maintenir des tests UI fragiles.
+- **Code Review obligatoire :** Même à 2 devs, la revue de code est le filet de sécurité le plus asymétrique (haut ROI, faible effort) pour intercepter les failles logiques (ex: race conditions).
 
 ---
 

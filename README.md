@@ -17,7 +17,6 @@
 
 3. **Migrations et lancement (Base de données SQLite locale) :**
    ```bash
-   python manage.py makemigrations payments registrations
    python manage.py migrate
    python manage.py runserver
    ```
