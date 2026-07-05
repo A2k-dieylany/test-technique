@@ -12,8 +12,7 @@
 
 2. **Installer les dépendances :**
    ```bash
-   pip install django djangorestframework requests pytest pytest-django
-   # Ou pip install -r requirements.txt si présent
+   pip install -r requirements.txt
    ```
 
 3. **Migrations et lancement (Base de données SQLite locale) :**
@@ -35,7 +34,7 @@ python manage.py test
 
 Ce projet implémente :
 - **Partie A (App `payments`)** : Un endpoint de webhook de paiement `/webhooks/payment/` ultra-sécurisé avec vérification HMAC-SHA256, idempotence garantie et vérification de cohérence du montant.
-- **Partie B2 (App `registrations`)** : Une API d'inscription anti-doublons `/registrations/` avec rate limiting, validation stricte de numéro (+221) et déclenchement d'un webhook sortant asynchrone (simulé).
+- **Partie B2 (App `registrations`)** : Une API d'inscription anti-doublons `/registrations/` avec rate limiting, validation stricte de numéro (+221) et déclenchement d'un webhook sortant synchrone avec retry (production : Celery).
 - **Partie C et conception** : Voir les fichiers `REFLEXION.md` et `CONCEPTION.md`.
 
 ## Choix Techniques et Arbitrages

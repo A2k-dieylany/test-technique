@@ -8,7 +8,7 @@ Voici le détail de l'utilisation :
 
 - **Structure initiale et Boilerplate (Django) :** Génération de la structure des fichiers (`settings.py`, `urls.py`, architecture des dossiers). L'IA est excellente pour scripter l'architecture de base (scaffolding).
 - **Rédaction des Tests Automatisés (Pytest) :** Une fois la logique métier implémentée (idempotence, signature, anti-doublon), l'IA a été utilisée pour écrire rapidement les cas de tests (fixtures, mocks `monkeypatch`, asserts). Cela permet de gagner un temps précieux sur le boilerplate de test.
-- **Mise en forme des documents :** L'IA a aidé à formater la réflexion système (`REFLEXION.md`) et le document de conception, notamment la génération des diagrammes Mermaid (flowcharts) pour expliquer clairement les processus métier.
+- **Mise en forme des documents :** L'IA a aidé à structurer et formater la réflexion système (`REFLEXION.md`) et le document de conception (`CONCEPTION.md`) pour garantir clarté et lisibilité.
 
 ## 2. Ce qui relève de MA réflexion et conception (Human-Led)
 
