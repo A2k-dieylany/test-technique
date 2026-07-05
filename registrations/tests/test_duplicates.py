@@ -1,11 +1,7 @@
 import pytest
 from django.urls import reverse
-from rest_framework.test import APIClient
 from registrations.models import Registration
 
-@pytest.fixture
-def api_client():
-    return APIClient()
 
 @pytest.fixture
 def existing_registration(db):

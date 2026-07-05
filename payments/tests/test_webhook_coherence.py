@@ -1,6 +1,5 @@
 import pytest
 from django.urls import reverse
-from rest_framework.test import APIClient
 from payments.models import Order, PaymentEvent
 
 @pytest.mark.django_db

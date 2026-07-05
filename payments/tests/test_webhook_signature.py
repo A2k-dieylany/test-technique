@@ -1,7 +1,6 @@
 import pytest
 from django.urls import reverse
-from rest_framework.test import APIClient
-import json
+
 
 @pytest.mark.django_db
 def test_invalid_signature(api_client):
